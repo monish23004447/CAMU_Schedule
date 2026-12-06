@@ -1,5 +1,7 @@
 # Ex08 CAMU Schedule using Bootstrap
-## Date:
+## Date: 06/12/2026
+NAME : MONISHKUMAR V
+REG NO : 212223040116
 
 ## AIM:
 To design a responsive and visually appealing CAMU Schedule using Bootstrap.
